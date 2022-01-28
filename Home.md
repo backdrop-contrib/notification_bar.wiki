@@ -1,4 +1,12 @@
-Welcome to the notification_bar wiki!
+Welcome to the Notification Bar wiki!
+
+## Editing the Notification content
+
+Look under **Configuration > Content authoring > Notification bar** (admin/config/content/notifications).
+
+## Permissions
+
+Don't forget to check permissions to grant users the ability to view and/or edit the Notification Bar.
 
 ## Overriding colors
 
